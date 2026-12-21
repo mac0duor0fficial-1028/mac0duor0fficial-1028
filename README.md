@@ -96,21 +96,20 @@
 
 <br/>
 
-<a href="https://github.com/mac0duor0fficial-1028">
+<a href="https://github.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://vercel.app">
     <source media="(prefers-color-scheme: light)" srcset="https://vercel.app">
     <img width="48%" src="https://vercel.app" alt="GitHub stats"/>
   </picture>
 </a>
-<a href="https://github.com/mac0duor0fficial-1028">
+<a href="https://github.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://vercel.app">
     <source media="(prefers-color-scheme: light)" srcset="https://vercel.app">
     <img width="48%" src="https://vercel.app" alt="Top languages"/>
   </picture>
 </a>
-
 
 <br/>
 
