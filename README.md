@@ -96,18 +96,16 @@
 
 <br/>
 
-<a href="https://github.com">
+<a href="https://github.com/mac0duor0fficial-1028">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://vercel.app">
-    <source media="(prefers-color-scheme: light)" srcset="https://vercel.app">
-    <img width="48%" src="+ https://github-stats-extended.vercel.app/api?username=octocat&theme=radical" alt="GitHub stats"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=mac0duor0fficial-1028&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=5eead4&amp;text_color=e9fbf8&amp;icon_color=2dd4bf">
+    <img width="48%" src="https://github-stats-extended.vercel.app/api?username=mac0duor0fficial-1028&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=0d9488&amp;text_color=27272a&amp;icon_color=0d9488" alt="GitHub stats"/>
   </picture>
 </a>
-<a href="https://github.com">
+<a href="https://github.com/mac0duor0fficial-1028">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://vercel.app">
-    <source media="(prefers-color-scheme: light)" srcset="https://vercel.app">
-    <img width="48%" src="https://vercel.app" alt="Top languages"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=mac0duor0fficial-1028&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=5eead4&amp;text_color=e9fbf8&amp;icon_color=2dd4bf">
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mac0duor0fficial-1028&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=0d9488&amp;text_color=27272a&amp;icon_color=0d9488" alt="Top languages"/>
   </picture>
 </a>
 
