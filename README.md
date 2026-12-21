@@ -132,14 +132,14 @@
 <br/>
 
 <!-- Replace YOUR-LINKEDIN-USERNAME and youremail@example.com with your real details -->
-<a href="https://linkedin.com/in/YOUR-LINKEDIN-USERNAME">
+<a href="https://www.linkedin.com/in/macphalen-oduor-9211643ab/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/link-linkedin-light.svg">
     <img src="assets/link-linkedin-dark.svg" height="34" alt="LinkedIn"/>
   </picture>
 </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="mailto:youremail@example.com">
+<a href="mac0duor0fficial@gmail.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/link-email-light.svg">
