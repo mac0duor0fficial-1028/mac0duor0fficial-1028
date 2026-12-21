@@ -98,18 +98,19 @@
 
 <a href="https://github.com/mac0duor0fficial-1028">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=mac0duor0fficial-1028&show_icons=true&include_all_commits=true&count_private=false&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=a1a1aa&icon_color=2dd4bf&ring_color=2dd4bf">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=mac0duor0fficial-1028&show_icons=true&include_all_commits=true&count_private=false&hide_border=true&bg_color=00000000&title_color=0a0a0a&text_color=52525b&icon_color=0d9488&ring_color=0d9488">
-    <img width="49%" src="https://github-readme-stats.shion.dev/api?username=mac0duor0fficial-1028&show_icons=true&include_all_commits=true&count_private=false&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=a1a1aa&icon_color=2dd4bf&ring_color=2dd4bf" alt="GitHub stats"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://vercel.app">
+    <source media="(prefers-color-scheme: light)" srcset="https://vercel.app">
+    <img width="48%" src="https://vercel.app" alt="GitHub stats"/>
   </picture>
 </a>
 <a href="https://github.com/mac0duor0fficial-1028">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=mac0duor0fficial-1028&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=a1a1aa">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=mac0duor0fficial-1028&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=0a0a0a&text_color=52525b">
-    <img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=mac0duor0fficial-1028&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=a1a1aa" alt="Top languages"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://vercel.app">
+    <source media="(prefers-color-scheme: light)" srcset="https://vercel.app">
+    <img width="48%" src="https://vercel.app" alt="Top languages"/>
   </picture>
 </a>
+
 
 <br/>
 
