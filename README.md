@@ -9,6 +9,7 @@
 <br/>
 
 <picture>
+  <br/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
   <img src="assets/about-dark.svg" width="100%" alt="About me. Technical focus: endlessly curious about the data space, exploring new concepts, tools and advanced architectures. Interests: solving puzzles on and off the board; Sudoku master and serious chess player."/>
