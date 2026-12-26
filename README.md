@@ -26,6 +26,8 @@
 
 </div>
 
+<br/>
+
 <p align="center">
   <!-- 1 · Languages, tooling & databases -->
   <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="48" height="48" alt="Bash" title="Bash"/>&nbsp;
